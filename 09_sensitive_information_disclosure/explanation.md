@@ -19,7 +19,7 @@
 Exploiting the calendar XML import XXE vulnerability granted access to the restricted `/internal/config` endpoint. The response exposed a JWT signing secret and valid PocketBase administrator credentials in plaintext.
 
 ## Steps to Reproduce
-Run `exploit.sh` (This script will login PocketBase as admin user and change an user's role to `god`. After, it sends a GET request to `internal_audit` collection.)
+Run `exploit.sh` (This script will login PocketBase as admin user and change an user's role to `staff` or above. After, it sends a GET request to `internal_audit` collection.)
 
 Or manually test following the steps:
 

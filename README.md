@@ -12,7 +12,7 @@ This repository documents a security assessment of the local Darkly web applicat
 
 ## Reproducing findings in the local lab
 
-Start the Darkly lab at `http://localhost:4942` before making requests. Findings 09 and 14 also use PocketBase at `http://localhost:8090`.
+After installing the local virtual machine provided by the subject, start the Darkly lab at `http://localhost:4942` before making requests. Findings 09 and 14 also use PocketBase at `http://localhost:8090`.
 
 Read a finding's `explanation.md` before running its script. Run scripts **from their own directory**, because several use relative paths for payloads and cookie jars. Follow the number of folders to reproduce the breach for dependencies. 
 ```
